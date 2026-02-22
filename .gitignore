@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Data (large files - uncomment if you want to track)
+# data/
+# data_folder/
+
+# Models
+models/
+*.pkl
+*.pickle
+
+# Cache
+.zillow_cache/
+
+# Temporary files
+*.tmp
+nul
+telemetry-id
